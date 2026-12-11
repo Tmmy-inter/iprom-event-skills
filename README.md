@@ -1,8 +1,8 @@
-# IProM Event Skills
+# Promotional Event Planning Skill
 
 [简体中文](README.zh-CN.md)
 
-IProM is an event-planning project by AIfRev LAB. This repository packages its six event-team roles and ten skills for Codex. A planner can extract constraints from a venue brief, compare two booth layouts and hand reception staff a set of cue cards. The same skill identifiers select the corresponding playbook in IProM.
+[Promotional Event Planning Skill](https://aifrev.com/work/iprom-event-skills/) by AIfRev LAB brings six event-team roles and ten skills to Codex. Use a venue brief to identify constraints, compare two booth layouts and hand reception staff a set of cue cards. The skill identifiers also work with the corresponding playbooks in IProM.
 
 ## Try one playbook
 

@@ -3,7 +3,7 @@ name: iprom-host-cue-cards
 description: Use when preparing concise event staff cards for guest arrivals, queues, demonstrations and transfers between hosts.
 ---
 
-# IProM · Host cue cards
+# Promotional Event Planning Skill · Host cue cards
 
 ## Inputs
 

@@ -3,7 +3,7 @@ name: iprom-appointment-schedule
 description: Use when scheduling event appointments across limited hosts, specialists, languages, meeting tables and travel windows.
 ---
 
-# IProM · Appointment scheduling
+# Promotional Event Planning Skill · Appointment scheduling
 
 ## Inputs
 

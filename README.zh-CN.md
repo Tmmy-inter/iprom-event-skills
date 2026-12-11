@@ -1,8 +1,8 @@
-# IProM 活动策划技能库
+# Promotional Event Planning Skill
 
 [English](README.md)
 
-IProM 是 AIfRev LAB 的活动策划项目。这个仓库把产品里的 6 个活动角色和 10 个技能整理成可在 Codex 项目中使用的文件。你可以从场馆资料里提取限制，让策划比较两套展位方案，再把选定方案交给现场接待。仓库和 IProM 共用技能标识，可以打开同一活动场景的操作手册。
+[Promotional Event Planning Skill](https://aifrev.com/work/iprom-event-skills/) 由 AIfRev LAB 开发，为 Codex 提供 6 个活动策划角色和 10 个技能。你可以从场馆资料里提取限制，让策划比较两套展位方案，再把选定方案交给现场接待。这套技能与 IProM 共用技能标识，可以打开对应的操作手册。
 
 ## 先看一份手册
 

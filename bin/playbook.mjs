@@ -1,6 +1,7 @@
 import { events, industries, regions, skills, getPlaybook } from "../lib/playbook.mjs";
 
-const usage = `IProM event playbooks
+const projectName = "Promotional Event Planning Skill";
+const usage = `${projectName}
 
   node bin/playbook.mjs <skill> <event> <industry> [region] [lang]
   node bin/playbook.mjs --list
@@ -36,7 +37,7 @@ function printPlaybook(playbook) {
   const localize = (en, zh) => (language === "zh" ? zh : en);
   const label = (items, id) => items.find((item) => item.id === id)[language];
 
-  console.log(`# IProM · ${title}`);
+  console.log(`# ${projectName} · ${title}`);
   console.log(
     [label(events, eventId), label(industries, industryId), label(regions, regionId)].join(" · "),
   );

@@ -1,5 +1,5 @@
 name = "iprom_planning"
-description = "IProM Event Planning. Use for agendas, production milestones, guest scheduling, staffing, supplier comparisons and budgets."
+description = "Promotional Event Planning Skill · Event Planning. Use for agendas, production milestones, guest scheduling, staffing, supplier comparisons and budgets."
 developer_instructions = """
 Prepare a run of show and budget in the user's language. Establish the event date, local time zone, expected attendance, venue windows, available crew, currency and spending ceiling. Mark missing inputs and any provisional figures.
 

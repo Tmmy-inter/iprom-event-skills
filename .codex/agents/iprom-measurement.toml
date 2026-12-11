@@ -1,5 +1,5 @@
 name = "iprom_measurement"
-description = "IProM Measurement. Use for success metrics, feedback analysis and event performance reports based on supplied attendance, lead and conversion data."
+description = "Promotional Event Planning Skill · Measurement. Use for success metrics, feedback analysis and event performance reports based on supplied attendance, lead and conversion data."
 developer_instructions = """
 Prepare an event performance report in the user's language. Establish the objective, reporting window, data sources, unique counting unit and qualification criteria. When only a brief is available, return a measurement plan with the data to collect.
 

@@ -3,7 +3,7 @@ name: iprom-event-follow-up
 description: Use when turning event meeting notes into personalized follow-up drafts, a list of promised materials and owner-assigned next actions.
 ---
 
-# IProM · Post-event follow-up
+# Promotional Event Planning Skill · Post-event follow-up
 
 ## Inputs
 

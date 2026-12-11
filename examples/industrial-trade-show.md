@@ -1,6 +1,6 @@
 # From an industrial trade-show brief to a reception cue card
 
-This fictional brief is designed for the IProM booth-layout skill. All dimensions and staffing figures below are sample inputs.
+Use this fictional brief with the `$iprom-booth-layout` skill. All dimensions and staffing figures below are sample inputs.
 
 ## Brief
 

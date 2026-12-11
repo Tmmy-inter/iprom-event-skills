@@ -3,7 +3,7 @@ name: iprom-venue-brief
 description: Use when extracting event access windows, freight routes, measurements, services, deadlines and unresolved bookings from a venue pack, drawing or quote.
 ---
 
-# IProM · Venue brief extraction
+# Promotional Event Planning Skill · Venue brief extraction
 
 ## Inputs
 

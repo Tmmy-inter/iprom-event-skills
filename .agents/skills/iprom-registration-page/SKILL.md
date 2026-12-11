@@ -3,7 +3,7 @@ name: iprom-registration-page
 description: Use when drafting an event registration page with session selection, capacity limits, waitlists, confirmation messages and check-in handoff.
 ---
 
-# IProM · Event registration page
+# Promotional Event Planning Skill · Event registration page
 
 ## Inputs
 

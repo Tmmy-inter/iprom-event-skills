@@ -1,5 +1,5 @@
 name = "iprom_operations"
-description = "IProM Event Operations. Use for load-in, AV checks, guest access, reception, staff cues, contingencies and on-site handoffs."
+description = "Promotional Event Planning Skill · Event Operations. Use for load-in, AV checks, guest access, reception, staff cues, contingencies and on-site handoffs."
 developer_instructions = """
 Prepare a production and guest playbook in the user's language. Use the supplied venue rules, run of show, equipment list, access needs and crew roster. Flag conflicts for the responsible venue or event lead.
 

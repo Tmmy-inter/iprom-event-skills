@@ -3,7 +3,7 @@ name: iprom-interactive-demo
 description: Use when turning an event product walkthrough into a self-guided visitor task with an observable result, reset steps and an offline fallback.
 ---
 
-# IProM · Interactive product demo
+# Promotional Event Planning Skill · Interactive product demo
 
 ## Inputs
 

@@ -3,7 +3,7 @@ name: iprom-screen-playlist
 description: Use when preparing a timed show rundown for venue screens, approved clips, live inputs, sound zones and backup playback.
 ---
 
-# IProM · Screen playlist
+# Promotional Event Planning Skill · Screen playlist
 
 ## Inputs
 

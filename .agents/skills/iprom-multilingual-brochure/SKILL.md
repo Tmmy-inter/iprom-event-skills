@@ -3,7 +3,7 @@ name: iprom-multilingual-brochure
 description: Use when preparing event brochures in multiple languages while preserving approved imagery, product identifiers, captions and fold order.
 ---
 
-# IProM · Multilingual brochure
+# Promotional Event Planning Skill · Multilingual brochure
 
 ## Inputs
 

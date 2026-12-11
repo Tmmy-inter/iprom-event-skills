@@ -3,7 +3,7 @@ name: iprom-key-visual
 description: Use when adapting an approved campaign visual to event signage, posters, counter graphics, takeaways and venue screens.
 ---
 
-# IProM · Key visual adaptation
+# Promotional Event Planning Skill · Key visual adaptation
 
 ## Inputs
 

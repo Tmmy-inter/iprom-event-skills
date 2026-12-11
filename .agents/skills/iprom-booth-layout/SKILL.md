@@ -3,7 +3,7 @@ name: iprom-booth-layout
 description: Use when planning a trade show booth, expo stand, roadshow station or pop-up and comparing visitor flow, equipment placement and service access.
 ---
 
-# IProM · Booth layout
+# Promotional Event Planning Skill · Booth layout
 
 ## Inputs
 
