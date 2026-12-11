@@ -5,6 +5,8 @@ description: Use when preparing concise event staff cards for guest arrivals, qu
 
 # Promotional Event Planning Skill · Host cue cards
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Identify staffed points, the door host, demonstrator, queue lead, exception owner and backups. Gather approved talking points, accessible destinations, transfer locations and the limits of each role.

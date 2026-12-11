@@ -5,6 +5,8 @@ description: Use when preparing a timed show rundown for venue screens, approved
 
 # Promotional Event Planning Skill · Screen playlist
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Collect the screen map, output resolutions, audio zones, show caller, operator, live inputs, approved asset versions, runtimes and embargo times. Identify the purpose, primary source and offline backup of each output.

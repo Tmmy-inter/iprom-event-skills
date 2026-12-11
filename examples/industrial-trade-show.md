@@ -1,5 +1,7 @@
 # From an industrial trade-show brief to a reception cue card
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 Use this fictional brief with the `$iprom-booth-layout` skill. All dimensions and staffing figures below are sample inputs.
 
 ## Brief

@@ -5,6 +5,8 @@ description: Use when turning event meeting notes into personalized follow-up dr
 
 # Promotional Event Planning Skill · Post-event follow-up
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Collect meeting references, guest or account identifiers, discussion notes, contact preferences, relevant permission, promised materials, responsible owner and next-action date. Keep uncertain matches separate.

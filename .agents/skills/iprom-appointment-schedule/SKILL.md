@@ -5,6 +5,8 @@ description: Use when scheduling event appointments across limited hosts, specia
 
 # Promotional Event Planning Skill · Appointment scheduling
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Collect guest references, roles, questions, preferred languages and availability. Check host expertise, table availability, time zone, slot lengths and inter-hall travel times. Identify the approver for any requested travel support.

@@ -24,7 +24,9 @@ node bin/playbook.mjs booth-layout trade-show industrial shanghai zh
 Read the brief in examples/industrial-trade-show.md. Use the iprom_planning subagent and the $iprom-booth-layout skill to compare two layouts. Hand the preferred option to iprom_operations for a reception cue card. Mark every pending venue confirmation in the handoff. Respond in Simplified Chinese.
 ```
 
-[工业展位示例](examples/industrial-trade-show.md) 展示了策划收到的简报、两种排布和现场人员拿到的接待手卡。要在已有 Codex 项目中复用，可将所需角色文件放入该项目的 `.codex/agents/`，再把对应技能目录放入 `.agents/skills/`，并将 [.codex/config.toml](.codex/config.toml) 中对应的角色配置合并到项目配置。[Codex 角色说明](https://developers.openai.com/codex/subagents/) · [Codex 技能说明](https://developers.openai.com/codex/skills/)
+[工业展示例 · 从场馆简报到两套展位方案和一张接待手卡](examples/industrial-trade-show.md)
+
+要在已有 Codex 项目中复用，可将所需角色文件放入该项目的 `.codex/agents/`，再把对应技能目录放入 `.agents/skills/`，并将 [.codex/config.toml](.codex/config.toml) 中对应的角色配置合并到项目配置。[Codex 角色说明](https://developers.openai.com/codex/subagents/) · [Codex 技能说明](https://developers.openai.com/codex/skills/)
 
 ## 按工作分工选择角色
 

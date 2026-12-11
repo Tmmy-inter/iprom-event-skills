@@ -5,6 +5,8 @@ description: Use when preparing event brochures in multiple languages while pres
 
 # Promotional Event Planning Skill · Multilingual brochure
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Collect the source copy, images, model codes, units, terminology, fold template, local contact routes and language reviewers. Rank editions by registration demand where data exists.

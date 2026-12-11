@@ -5,6 +5,8 @@ description: Use when drafting an event registration page with session selection
 
 # Promotional Event Planning Skill · Event registration page
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Gather guest roles, session times and capacities, time zone, host policy, supported languages and arrangements for accessibility or dietary requests. Identify what the desk needs to find a booking.

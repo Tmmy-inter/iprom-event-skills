@@ -24,7 +24,9 @@ Open the cloned repository in Codex. The project provides its roles in [.codex/a
 Read the brief in examples/industrial-trade-show.md. Use the iprom_planning subagent and the $iprom-booth-layout skill to compare two layouts. Hand the preferred option to iprom_operations for a reception cue card. Mark every pending venue confirmation in the handoff.
 ```
 
-The [worked example](examples/industrial-trade-show.md) shows the two options and the cue card that reception gets. To use the same workflows in another Codex project, copy the relevant role files into its `.codex/agents/` directory and their associated skill folders into `.agents/skills/`. Merge the matching role entries from [.codex/config.toml](.codex/config.toml) into your project configuration. [Codex subagents](https://developers.openai.com/codex/subagents/) · [Codex skills](https://developers.openai.com/codex/skills/)
+[From a venue brief to two booth layouts and a reception cue card](examples/industrial-trade-show.md)
+
+To use the same workflows in another Codex project, copy the relevant role files into its `.codex/agents/` directory and their associated skill folders into `.agents/skills/`. Merge the matching role entries from [.codex/config.toml](.codex/config.toml) into your project configuration. [Codex subagents](https://developers.openai.com/codex/subagents/) · [Codex skills](https://developers.openai.com/codex/skills/)
 
 ## Choose a role
 

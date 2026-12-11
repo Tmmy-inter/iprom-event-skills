@@ -5,6 +5,8 @@ description: Use when adapting an approved campaign visual to event signage, pos
 
 # Promotional Event Planning Skill · Key visual adaptation
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Identify the approved master, product reference, language, supplier dielines and display specifications. Record target dimensions, viewing distance, lighting and intended guest action for each surface.

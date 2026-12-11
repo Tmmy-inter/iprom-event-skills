@@ -5,6 +5,8 @@ description: Use when extracting event access windows, freight routes, measureme
 
 # Promotional Event Planning Skill · Venue brief extraction
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Identify the venue pack version, drawing number, quote date, supplier contact and scope of quoted services. Record missing or conflicting revisions before combining sources.

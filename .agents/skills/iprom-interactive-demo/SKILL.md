@@ -5,6 +5,8 @@ description: Use when turning an event product walkthrough into a self-guided vi
 
 # Promotional Event Planning Skill · Interactive product demo
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Choose one visitor goal. Identify approved demo material, device, starting state, expected result, reset controls and the specialist who handles questions beyond the script. Use synthetic records for examples.

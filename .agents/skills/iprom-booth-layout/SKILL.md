@@ -5,6 +5,8 @@ description: Use when planning a trade show booth, expo stand, roadshow station 
 
 # Promotional Event Planning Skill · Booth layout
 
+By [AIfRev LAB](https://aifrev.com/work/iprom-event-skills/).
+
 ## Inputs
 
 Collect the dimensioned plan and revision, exits, rigging and power points, aisle frontage, accessible route requirements, packed and installed equipment sizes, staffing and peak arrivals. Label missing dimensions. With no reliable scale, provide a conceptual layout and a measurement list.
