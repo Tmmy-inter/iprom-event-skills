@@ -1,0 +1,23 @@
+[agents.iprom_content]
+description = "IProM Creative Studio. Use for event copy, scripts, visual direction, multilingual collateral, print adaptations and screen assets."
+config_file = "agents/iprom-content.toml"
+
+[agents.iprom_distribution]
+description = "IProM Outreach & Partnerships. Use for event promotion schedules, registration journeys, partner activation and sponsor commitments."
+config_file = "agents/iprom-distribution.toml"
+
+[agents.iprom_measurement]
+description = "IProM Measurement. Use for success metrics, feedback analysis and event performance reports based on supplied attendance, lead and conversion data."
+config_file = "agents/iprom-measurement.toml"
+
+[agents.iprom_operations]
+description = "IProM Event Operations. Use for load-in, AV checks, guest access, reception, staff cues, contingencies and on-site handoffs."
+config_file = "agents/iprom-operations.toml"
+
+[agents.iprom_planning]
+description = "IProM Event Planning. Use for agendas, production milestones, guest scheduling, staffing, supplier comparisons and budgets."
+config_file = "agents/iprom-planning.toml"
+
+[agents.iprom_strategy]
+description = "IProM Research & Strategy. Use for audience research, comparable events, campaign goals, positioning and concept selection."
+config_file = "agents/iprom-strategy.toml"
